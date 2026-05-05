@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>manager</title>
+    <link rel="stylesheet" href="css/pms.css">
+
+</head>
+<body>
+    <table id="tabelaReservas">
+        <thead  id="cabecalho"> 
+            <tr>
+                <th>Voucher</th>
+                <th>Nome do hóspede</th>
+                <th>Check-in</th>
+                <th>Check-out</th>
+                <th>Quantidade de pessoas</th>
+                <th>Canal</th>
+                <th>Valor</th>
+            </tr>
+        </thead>  
+        <tbody id="listaReservas"></tbody>           
+    </table>
+
+    <button id="novaReservaBtn">+</button>
+    <div id="fade" class="hide"></div>
+    <div id="modal" class="hide">
+        <div class="modal-header">
+            <h2>Nova reserva</h2>
+            <button id="close-modal">Cancelar</button>
+        </div>
+        <div id="modal-body">
+            <form id="formNovaReserva">
+                <label for="nome">Nome do hóspede</label>
+                <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+                <p></p>
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" name="checkin" required>
+                <p></p>
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" name="checkout" required>
+                <p></p>
+                <label for="pessoas">Quantidade de pessoas</label>
+                <input type="number" id="pessoas" name="pessoas" placeholder="0" required>
+                <p></p>
+                <label for="canal">Canal</label>
+                <input type="text" id="canal" name="canal" placeholder="Booking, Site, Particular, etc." required>
+                <p></p>
+                <label for="valor">Valor</label>
+                <input type="number" id="valor" name="valor" placeholder="R$" required>
+                <p></p>
+                <button type="submit" id="salvarReserva">Salvar</button>
+            </form>
+        </div>
+        
+    </div>
+
+    <script src="js/apppms.js"></script>
+</body>
+</html> 
